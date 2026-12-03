@@ -1,0 +1,107 @@
+:root {
+  color-scheme: dark;
+  --ink: #172635;
+  --navy: #1c2b3a;
+  --paper: #eee9dd;
+  --cream: #f5f0e5;
+  --bronze: #c3a074;
+  --muted: #c8c6bd;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--navy); color: var(--cream); font-family: Georgia, "Times New Roman", serif; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid #e8c99f; outline-offset: 5px; }
+.skip-link { position: absolute; z-index: 5; top: -5rem; left: 1rem; padding: .8rem; background: var(--cream); color: var(--ink); }
+.skip-link:focus { top: 1rem; }
+.wrap { width: min(1380px, calc(100% - 10%)); margin: 0 auto; }
+.hero { position: relative; min-height: min(850px, 100svh); display: flex; flex-direction: column; background: linear-gradient(90deg, rgba(20, 33, 48, .9) 0%, rgba(20, 33, 48, .58) 42%, rgba(20, 33, 48, .05) 76%), linear-gradient(0deg, rgba(20, 33, 48, .75), transparent 22%), url("Rainy%20Edwardian%20Bicycle%20Street-1.png") center / cover no-repeat; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding-top: 30px; gap: 1rem; }
+.brand { display: inline-block; line-height: 0; }
+.brand img { display: block; width: 184px; max-width: 100%; mix-blend-mode: screen; opacity: .9; }
+.top-link, .eyebrow, .section-label, .card-number, .card-action, .team-heading, .team-role, .footer, .hero-foot, .button, .coming-note { font-family: "Trebuchet MS", Arial, sans-serif; }
+.top-link { text-decoration: none; text-transform: uppercase; letter-spacing: .14em; font-size: .65rem; color: var(--cream); }
+.top-link span { color: var(--bronze); margin-left: .5rem; font-size: 1rem; }
+.hero-content { flex: 1; display: flex; align-items: center; padding-top: 4rem; padding-bottom: 4rem; }
+.hero-copy { max-width: 650px; }
+.eyebrow { color: var(--bronze); text-transform: uppercase; font-weight: 700; font-size: .65rem; letter-spacing: .2em; line-height: 1.7; }
+.rule { display: inline-block; width: 33px; height: 1px; background: currentColor; vertical-align: middle; margin-right: .8rem; }
+.rule.short { width: 15px; margin: 0 0 0 .8rem; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { margin: 1.7rem 0; font-size: clamp(3.2rem, 6.4vw, 6.5rem); font-weight: 400; line-height: 1.02; letter-spacing: -.045em; }
+h1 em, h2 em { color: #d3b28b; font-weight: 400; }
+.hero-description { max-width: 390px; color: #e4ddd0; line-height: 1.75; font-size: 1.1rem; }
+.button { display: inline-flex; gap: 2.5rem; align-items: center; justify-content: space-between; margin-top: 1.6rem; padding: 1.1rem 1.4rem; background: #c1a17d; color: #182534; font-size: .67rem; text-decoration: none; text-transform: uppercase; letter-spacing: .13em; font-weight: bold; transition: background .2s; }
+.button:hover { background: #dfc5a4; }
+.button span { font-size: 1rem; }
+.hero-foot { display: flex; justify-content: space-between; padding-bottom: 28px; color: #e2d9c9; font-size: .63rem; letter-spacing: .12em; text-transform: uppercase; }
+.hero-foot span span { color: var(--bronze); padding: 0 .5rem; }
+.section { padding-top: clamp(5rem, 9vw, 9rem); padding-bottom: clamp(5rem, 9vw, 9rem); }
+.intro { display: grid; grid-template-columns: 1fr 2.5fr .5fr; gap: 2rem; align-items: start; }
+.section-label { color: var(--muted); font-size: .65rem; text-transform: uppercase; letter-spacing: .13em; padding-top: .5rem; }
+.section-label span { color: var(--bronze); margin-right: 1rem; }
+h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.035em; line-height: 1.1; margin: 1.2rem 0 1.7rem; }
+.lead { max-width: 670px; color: #d0d0ca; font-size: 1.08rem; line-height: 1.9; }
+.intro-mark { color: #b89a77; font-size: 5rem; line-height: 1; text-align: right; opacity: .65; }
+.case-section { color: var(--ink); background: radial-gradient(ellipse at 15% 15%, #f5f0e6 0%, transparent 45%), radial-gradient(ellipse at 100% 100%, #d7d0c0 0%, transparent 55%), var(--paper); }
+.case-section .eyebrow { color: #856848; }
+.case-section h2 em { color: #9c7654; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; }
+.section-heading h2 { margin-bottom: 0; }
+.section-heading > p { color: #56616a; line-height: 1.7; font-size: .95rem; margin-bottom: .3rem; }
+.coming-note { margin: 2.5rem 0 1rem; color: #52606a; font-size: .72rem; letter-spacing: .03em; }
+.case-grid { display: grid; grid-template-columns: repeat(5, 1fr); border-left: 1px solid #bfb4a3; }
+.case-card { min-height: 260px; display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid #bfb4a3; border-left: 0; text-decoration: none; transition: background .2s, transform .2s; }
+.case-card:hover { background: rgba(255,255,255,.35); transform: translateY(-4px); }
+.card-number { color: #80684f; font-size: .6rem; font-weight: bold; letter-spacing: .13em; text-transform: uppercase; }
+.card-icon { color: #a78663; font-size: 2rem; margin: 2rem 0 .6rem; }
+.case-card h3 { font-weight: 400; font-size: clamp(1.25rem, 1.5vw, 1.7rem); line-height: 1.18; }
+.card-action { margin-top: auto; color: #6a5947; font-size: .6rem; font-weight: bold; letter-spacing: .12em; text-transform: uppercase; }
+.card-action span { float: right; font-size: 1rem; }
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(4rem, 10vw, 10rem); }
+.about-signoff { margin-top: 2rem; color: #c4a682; font-style: italic; }
+.team { align-self: center; }
+.team-heading { display: flex; justify-content: space-between; gap: 1rem; padding-bottom: 1rem; color: var(--bronze); font-size: .6rem; font-weight: bold; text-transform: uppercase; letter-spacing: .14em; }
+.team ul { list-style: none; margin: 0; padding: 0; }
+.team li { display: grid; grid-template-columns: 2.5rem 1fr auto; gap: 1rem; align-items: center; padding: 1.4rem 0; border-top: 1px solid rgba(195,160,116,.35); }
+.team li:last-child { border-bottom: 1px solid rgba(195,160,116,.35); }
+.team-number { color: #b99b78; font-size: .75rem; }
+.team-name { font-size: 1.35rem; }
+.team-role { color: #d0d0ca; text-align: right; font-size: .64rem; letter-spacing: .06em; }
+.footer { border-top: 1px solid rgba(195,160,116,.3); color: #c1c3c0; font-size: .6rem; letter-spacing: .12em; text-transform: uppercase; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.5rem; padding-top: 1.8rem; padding-bottom: 1.8rem; }
+.footer span span { color: var(--bronze); }
+.footer a { text-decoration: none; }
+.placeholder-page { min-height: 100svh; display: grid; place-items: center; background: linear-gradient(90deg, rgba(20,33,48,.94), rgba(20,33,48,.75)), url("Rainy%20Edwardian%20Bicycle%20Street-1.png") center / cover; }
+.placeholder { width: min(680px, 90%); padding: 4rem 0; }
+.placeholder-brand { margin-bottom: 3rem; }
+.placeholder h1 { font-size: clamp(3rem, 6vw, 5rem); }
+.placeholder > p:not(.eyebrow) { color: #e4ddd0; line-height: 1.7; }
+@media (max-width: 850px) {
+  .hero { min-height: 740px; background-position: 65% center; }
+  .case-grid { grid-template-columns: repeat(2, 1fr); border-top: 1px solid #bfb4a3; }
+  .case-card { border-top: 0; }
+  .intro { grid-template-columns: 1fr 3fr; }
+  .intro-mark { display: none; }
+  .about { gap: 4rem; }
+}
+@media (max-width: 600px) {
+  .wrap { width: calc(100% - 2.5rem); }
+  .hero { min-height: 720px; background-image: linear-gradient(90deg, rgba(20,33,48,.9), rgba(20,33,48,.5)), linear-gradient(0deg, rgba(20,33,48,.8), transparent 35%), url("Rainy%20Edwardian%20Bicycle%20Street-1.png"); }
+  .brand img { width: 140px; }
+  .top-link { font-size: .57rem; }
+  .hero-foot { font-size: .55rem; }
+  .intro, .about { grid-template-columns: 1fr; }
+  .intro { gap: 1.5rem; }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 1.5rem; }
+  .case-card { min-height: 220px; padding: 1rem; }
+  .card-icon { margin-top: 1.5rem; }
+  .team li { grid-template-columns: 1.5rem 1fr; }
+  .team-role { grid-column: 2; text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .case-card, .button { transition: none; }
+}
