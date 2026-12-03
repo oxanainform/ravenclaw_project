@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conclusions and planning recommendations from Sharp Eye's bike-sharing investigation.">
+  <title>Conclusions | Sharp Eye</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="conclusions.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="chapter-header">
+    <div class="topbar wrap">
+      <a class="brand" href="index.html" aria-label="Sharp Eye home">
+        <img src="Steampunk%20Sharp%20Eye%20Emblem%20Jiova.png" alt="Sharp Eye">
+      </a>
+      <a class="top-link" href="index.html#case-files">All case files <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="chapter-nav wrap" aria-label="Investigation chapters">
+      <a href="index.html">Home</a>
+      <a href="about-our-customer.html">Our customer</a>
+      <a href="what-data-shows.html">What data shows</a>
+      <a href="additional-research.html">Additional research</a>
+      <a href="conclusions.html" aria-current="page">Conclusions</a>
+      <a href="coming-soon.html#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="customer-hero wrap" aria-labelledby="conclusions-title">
+      <div>
+        <p class="eyebrow"><span class="rule"></span> Case file No. 04</p>
+        <h1 id="conclusions-title">The <em>conclusions.</em></h1>
+        <p class="customer-intro">The clues come together.</p>
+        <p class="lead">We return to our original questions and consider what the historical patterns could mean for bike-sharing planning.</p>
+        <a class="button" href="#questions">Explore the findings <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="customer-art">
+        <img src="Snowy%20Edwardian%20Station%20Bicycles-3.png" alt="Snow-covered bicycles outside a lamplit Edwardian railway station.">
+        <figcaption>Every season tells a story <span aria-hidden="true">✦</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="case-section" id="questions" aria-labelledby="questions-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 01 · Returning to the questions</p>
+        <h2 id="questions-title">What did we <em>find?</em></h2>
+        <ol class="question-list conclusions-answers">
+          <li><span>01</span><div><h3>Are there identifiable morning and evening commuting peaks?</h3><p>Yes. On working days, demand peaks around <strong>08:00 and 17:00–18:00</strong>.</p></div></li>
+          <li><span>02</span><div><h3>Do people use bikes differently on weekdays and weekends?</h3><p>Hourly patterns differ: non-working-day demand peaks around <strong>13:00</strong>, while working days have morning and evening peaks. Non-working days include weekends and holidays.</p></div></li>
+          <li><span>03</span><div><h3>Does the behaviour change between seasons?</h3><p>Demand changes through the year. June and September have the highest daily averages; January has the lowest. Season-code labels differ between the report and the original README and need confirmation.</p></div></li>
+          <li><span>04</span><div><h3>Are there specific hours when demand suddenly increases?</h3><p>The average hourly profile shows pronounced increases around the expected morning and evening peaks. Individual anomalies would require further investigation.</p></div></li>
+          <li><span>05</span><div><h3>Does bad weather affect commuting and recreational cycling differently?</h3><p>Weather is associated with demand: clear days have higher average rentals than light-rain/snow days. These totals do not establish how weather affects each trip purpose, which is not recorded.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap data-section" aria-labelledby="recommendations-title">
+      <p class="eyebrow"><span class="rule"></span> 02 · From insight to action</p>
+      <h2 id="recommendations-title">Business <em>recommendations.</em></h2>
+      <article class="recommendation">
+        <h3>2.1. Optimise daily fleet availability</h3>
+        <p>Consider different operational schedules for working and non-working days, ensuring sufficient bicycle availability before expected demand peaks.</p>
+        <figure class="chart-card chart-card-wide">
+          <h3>Hourly demand by working-day status</h3>
+          <img src="website-charts/hourly-day-type.svg" alt="Working-day rentals peak around 08:00 and 17:00–18:00, while non-working-day rentals peak around 13:00." loading="lazy">
+          <figcaption>Working days have morning and evening peaks; non-working-day demand peaks around midday. Averages use observed hours only.</figcaption>
+        </figure>
+      </article>
+      <article class="recommendation">
+        <h3>2.2. Develop differentiated customer and marketing strategies</h3>
+        <p>The differences between working-day and non-working-day demand suggest potential usage patterns that could be explored through differentiated commercial strategies. Individual trip purposes are not recorded.</p>
+      </article>
+      <article class="recommendation">
+        <h3>2.3. Implement seasonal resource and budget planning</h3>
+        <p>Monthly rental demand varies, suggesting that operational and marketing budgets could be adjusted through the year. These are proposed actions to test, not measured outcomes.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Period</th><th scope="col">Observed demand</th><th scope="col">Recommended strategy</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">January</th><td>Lowest</td><td>Major maintenance, fleet refurbishment, cost optimisation and promotional experiments</td></tr>
+              <tr><th scope="row">April–May</th><td>Preparation period</td><td>Prepare fleet, recruit seasonal staff and launch pre-season campaigns</td></tr>
+              <tr><th scope="row">June</th><td>Peak</td><td>Increase operational capacity and ensure maximum fleet availability</td></tr>
+              <tr><th scope="row">July–August</th><td>Between identified peaks</td><td>Monitor demand and prepare for September</td></tr>
+              <tr><th scope="row">September</th><td>Peak</td><td>Increase fleet availability and operational coverage</td></tr>
+              <tr><th scope="row">October–December</th><td>Post-peak planning</td><td>Evaluate annual performance and prepare winter operations</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+      <article class="recommendation">
+        <h3>2.4. Introduce weather-responsive operational planning</h3>
+        <p>Weather conditions are associated with rental demand, so forecasts could inform short-term planning. These comparisons do not prove causation; the light-rain/snow group contains only 21 days, and severe weather has no daily observations.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col">Expected weather</th><th scope="col">Recommended action</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Clear weather</th><td>Maximise fleet availability and prepare for higher demand.</td></tr>
+              <tr><th scope="row">Cloudy weather</th><td>Maintain standard operational capacity, adjusted to forecast demand.</td></tr>
+              <tr><th scope="row">Light rain or snow</th><td>Consider reducing redistribution activity and prioritising suitable maintenance tasks.</td></tr>
+              <tr><th scope="row">Severe weather</th><td>Prioritise customer safety, infrastructure protection and service continuity.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Test discounts during safe but less favourable weather conditions as a possible commercial opportunity.</p>
+      </article>
+      <article class="recommendation">
+        <h3>2.5. Develop an event-driven operational and marketing strategy</h3>
+        <p>Consider maintaining a city event calendar as part of operational planning. Days with recorded events averaged about 7.5% more rentals than days without one, but this association does not establish that events caused the difference.</p>
+      </article>
+    </section>
+
+    <section class="case-section" aria-labelledby="limitations-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 03 · The bigger picture</p>
+        <h2 id="limitations-title">Analytical <em>limitations.</em></h2>
+        <ul class="limitations-list">
+          <li>Commuting and recreational behaviour are inferred from rental patterns rather than confirmed individual trip purposes.</li>
+          <li>The 7.5% difference between recorded event and other days is an observed association. Seasonality, weather and day of the week may also contribute.</li>
+          <li>The absence of unexpected peaks in aggregated hourly patterns does not mean individual demand anomalies never occurred.</li>
+          <li>Station-level data would be required to determine precisely where bicycles should be redistributed.</li>
+          <li>The findings are based on historical 2011–2012 data and should be validated against more recent observations before implementation.</li>
+        </ul>
+        <figure class="chart-card chart-card-wide">
+          <h3>Daily demand over time</h3>
+          <img src="website-charts/daily-demand-over-time.svg" alt="Daily rentals and their 30-day rolling average fluctuate seasonally and generally increase from 2011 to 2012." loading="lazy">
+          <figcaption>Daily demand varies through each year and was generally higher in 2012 than 2011. The bronze line shows a 30-day rolling mean; these historical patterns may not reflect current demand.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="next-chapter">
+      <div class="wrap next-chapter-inner">
+        <div><p class="eyebrow">Continue the investigation</p><h2>Next: <em>Resources.</em></h2><p>The final chapter is coming soon.</p></div>
+        <a class="button" href="coming-soon.html#resources">Next case file <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>SHARP EYE <span aria-hidden="true">✦</span> DATA AGENCY</span><a href="index.html">Home</a><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
