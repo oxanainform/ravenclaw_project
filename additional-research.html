@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore recorded Washington, D.C. events and their association with bike-sharing demand in 2011–2012.">
+  <title>Additional research | Sharp Eye</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="events-data.js" defer></script>
+  <script src="event-calendar.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="chapter-header">
+    <div class="topbar wrap">
+      <a class="brand" href="index.html" aria-label="Sharp Eye home">
+        <img src="Steampunk%20Sharp%20Eye%20Emblem%20Jiova.png" alt="Sharp Eye">
+      </a>
+      <a class="top-link" href="index.html#case-files">All case files <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="chapter-nav wrap" aria-label="Investigation chapters">
+      <a href="index.html">Home</a>
+      <a href="about-our-customer.html">Our customer</a>
+      <a href="what-data-shows.html">What data shows</a>
+      <a href="additional-research.html" aria-current="page">Additional research</a>
+      <a href="coming-soon.html#conclusions">Conclusions</a>
+      <a href="coming-soon.html#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="data-intro wrap">
+      <p class="eyebrow"><span class="rule"></span> Case file No. 03</p>
+      <h1>Additional <em>research.</em></h1>
+      <p class="lead">Could a city’s gatherings leave a trace in its bike-sharing data? We add a new clue: recorded public events in Washington, D.C.</p>
+      <p class="data-context">We match event dates to daily rental counts for 2011–2012. A day with several recorded events is counted once in the comparison.</p>
+      <a class="button" href="#event-calendar">Explore the calendar <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="case-section" id="event-calendar" aria-labelledby="calendar-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 01 · An additional clue</p>
+        <h2 id="calendar-title">A city’s <em>calendar.</em></h2>
+        <p class="research-copy">The team extracted event names and dates from the <a href="https://hsema.dc.gov/page/msetg-special-events-calendar">D.C. special-events calendars</a>. Browse the recorded dates below. Hover over, focus, or select a bronze date to reveal its event names.</p>
+        <div class="calendar-layout">
+          <div class="calendar-panel">
+            <div class="calendar-controls">
+              <button type="button" id="previous-month" aria-label="Previous month">←</button>
+              <label for="event-month">Month and year</label>
+              <select id="event-month"></select>
+              <button type="button" id="next-month" aria-label="Next month">→</button>
+            </div>
+            <div class="calendar-weekdays" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+            <div class="calendar-days" id="calendar-days" aria-label="Calendar dates"></div>
+            <p class="calendar-legend"><span aria-hidden="true">●</span> Date with a recorded event</p>
+            <noscript><p>JavaScript is required for the interactive calendar. You can still read the <a href="public_events_dataset/Washington_DC_Events_2011_2012.csv">event CSV</a>.</p></noscript>
+          </div>
+          <aside class="event-details-panel" aria-live="polite">
+            <p class="eyebrow">From the records</p>
+            <h3 id="event-details-heading">Event details</h3>
+            <div id="event-details">Hover over, focus, or select a marked date to see its recorded events.</div>
+            <p class="event-details-note">The extracted dataset contains event names and dates, but not event times or locations.</p>
+          </aside>
+        </div>
+        <p class="research-copy research-source">The source is a selection of recorded special events, not a complete list of everything happening in the city. <a href="public_events_dataset/Washington_DC_Events_2011_2012.csv">View the extracted event data</a>.</p>
+      </div>
+    </section>
+
+    <section class="data-section wrap" aria-labelledby="comparison-title">
+      <p class="eyebrow"><span class="rule"></span> 02 · The comparison</p>
+      <h2 id="comparison-title">Do events coincide with <em>more rides?</em></h2>
+      <div class="chart-grid">
+        <figure class="chart-card">
+          <h3>Days with and without a recorded event</h3>
+          <img src="website-charts/event-day-distribution.svg" alt="Of 731 days, 119 had a recorded event and 612 had no recorded event." loading="lazy">
+          <figcaption>Of the 731 days in the rental dataset, 119 (16.3%) had at least one recorded event. Another 612 had no event in our extracted records.</figcaption>
+        </figure>
+        <figure class="chart-card">
+          <h3>Average daily bike rentals</h3>
+          <img src="website-charts/events-rental-comparison.svg" alt="Daily rentals averaged 4,784.50 on recorded event days and 4,449.88 on days without a recorded event." loading="lazy">
+          <figcaption>Recorded event days averaged 4,784.50 rentals, compared with 4,449.88 on days without a recorded event—about 7.5% higher.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="meaning-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 03 · Reading the evidence</p>
+        <h2 id="meaning-title">A clue, <em>not a verdict.</em></h2>
+        <div class="research-insights">
+          <p>These averages describe an association. They do not prove that events caused the difference in bike rentals.</p>
+          <p>Event days and other days are not directly alike: 98 of the 119 recorded event days were non-working days. Season and weather may also influence demand.</p>
+          <p>A useful next step is to compare working and non-working days separately, then consider season and weather. Event attendance and individual trip purposes are not captured in these data.</p>
+        </div>
+      </div>
+    </section>
+    <section class="next-chapter">
+      <div class="wrap next-chapter-inner">
+        <div><p class="eyebrow">Continue the investigation</p><h2>Next: <em>Conclusions.</em></h2><p>The next chapter is coming soon.</p></div>
+        <a class="button" href="coming-soon.html#conclusions">Next case file <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>SHARP EYE <span aria-hidden="true">✦</span> DATA AGENCY</span><a href="index.html">Home</a><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="390.439412pt" height="280.8pt" viewBox="0 0 390.439412 280.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T14:42:20.963089</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 280.8 
+L 390.439412 280.8 
+L 390.439412 0 
+L 0 0 
+z
+" style="fill: #f3eee4"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 308.864081 140.4 
+C 308.864081 128.695808 306.935757 117.071177 303.156703 105.993864 
+C 299.377649 94.916551 293.799241 84.537156 286.645947 75.273329 
+C 279.492652 66.009502 270.861722 57.987188 261.100451 51.529193 
+C 251.339181 45.071197 240.580277 40.265318 229.256662 37.304937 
+C 217.933047 34.344556 206.198669 33.269921 194.5257 34.124272 
+C 182.852732 34.978623 171.39987 37.750346 160.627962 42.327911 
+C 149.856054 46.905475 139.911545 53.226649 131.194588 61.037076 
+C 122.477632 68.847504 115.106736 78.041001 109.378496 88.247634 
+C 103.650256 98.454268 99.642547 109.535277 97.516634 121.044777 
+C 95.390722 132.554278 95.175508 144.335796 96.879652 155.91526 
+C 98.583796 167.494725 102.18413 178.714711 107.535782 189.123742 
+C 112.887433 199.532773 119.917646 208.989337 128.343535 217.112914 
+C 136.769423 225.236492 146.476435 231.916642 157.073975 236.884564 
+C 167.671515 241.852487 179.015507 245.040642 190.649485 246.320744 
+C 202.283463 247.600846 214.049261 246.95549 225.47344 244.410646 
+C 236.89762 241.865801 247.824866 237.456065 257.815484 231.35888 
+L 202.304081 140.4 
+z
+" style="fill: #24384b; stroke: #f3eee4; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 257.815484 231.35888 
+C 273.405603 221.844367 286.290884 208.479573 295.229666 192.552366 
+C 304.168448 176.625158 308.864081 158.664111 308.864081 140.4 
+L 202.304081 140.4 
+z
+" style="fill: #a77d56; stroke: #f3eee4; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #24384b" transform="translate(7.2 79.629077)">No recorded event</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #24384b" transform="translate(54.215625 91.631812)">612 days</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #24384b" transform="translate(304.522224 194.364282)">Recorded event</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #24384b" transform="translate(304.522224 206.367017)">119 days</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="132.609892" y="103.883382" transform="rotate(-0 132.609892 103.883382)">83.7%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="271.99827" y="182.111931" transform="rotate(-0 271.99827 182.111931)">16.3%</text>
+   </g>
+  </g>
+ </g>
+</svg>

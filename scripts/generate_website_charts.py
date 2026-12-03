@@ -42,7 +42,7 @@ def finish(fig, ax, name):
     plt.close(fig)
 
 
-def bar_chart(data, labels, name, ylabel="Average daily rentals"):
+def bar_chart(data, labels, name, ylabel="Average daily rentals", label_format="%.0f"):
     fig, ax = plt.subplots(figsize=(9, 4))
     bars = ax.bar(range(len(data)), data, color=BRONZE, width=0.65)
     ax.set_xticks(range(len(labels)), labels, rotation=25 if len(labels) > 5 else 0, ha="right" if len(labels) > 5 else "center")
@@ -50,7 +50,7 @@ def bar_chart(data, labels, name, ylabel="Average daily rentals"):
     ax.set_ylim(0, max(data) * 1.17)
     ax.yaxis.grid(True, color=GRID, alpha=0.75)
     ax.set_axisbelow(True)
-    ax.bar_label(bars, fmt="%.0f", padding=4, fontsize=9, color=NAVY)
+    ax.bar_label(bars, fmt=label_format, padding=4, fontsize=9, color=NAVY)
     finish(fig, ax, name)
 
 

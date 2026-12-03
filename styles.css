@@ -115,6 +115,31 @@ h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.
 .chart-card-wide img { max-width: 950px; margin: 0 auto; }
 .chart-card figcaption { margin-top: 1.2rem; color: #445460; font-size: .98rem; line-height: 1.7; }
 .data-note { max-width: 900px; margin: 1.5rem 0 0; color: #d0d0ca; line-height: 1.7; font-size: .9rem; }
+.research-copy { max-width: 850px; color: #455660; font-size: 1.05rem; line-height: 1.8; }
+.research-copy a { color: #705336; text-underline-offset: .2em; }
+.research-source { margin: 1.5rem 0 0; font-size: .9rem; }
+.calendar-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(220px, .7fr); gap: 1.5rem; margin-top: 2rem; }
+.calendar-panel, .event-details-panel { background: #f7f2e8; border: 1px solid #c8bbaa; padding: clamp(1rem, 3vw, 2rem); }
+.calendar-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1.5rem; }
+.calendar-controls label { font: bold .65rem "Trebuchet MS", Arial, sans-serif; text-transform: uppercase; letter-spacing: .1em; }
+.calendar-controls button, .calendar-controls select { color-scheme: light; color: var(--ink); background: #f7f2e8; border: 1px solid #ab9a86; font: 1rem Georgia, serif; padding: .5rem .7rem; }
+.calendar-controls select { flex: 1; min-width: 9rem; }
+.calendar-controls button { cursor: pointer; }
+.calendar-controls button:disabled { opacity: .4; cursor: default; }
+.calendar-weekdays, .calendar-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .35rem; text-align: center; }
+.calendar-weekdays { margin-bottom: .5rem; color: #6a5947; font: bold .65rem "Trebuchet MS", Arial, sans-serif; text-transform: uppercase; }
+.calendar-day, .calendar-event-day { display: grid; place-items: center; min-height: 2.8rem; color: var(--ink); font: 1rem Georgia, serif; }
+.calendar-event-day { background: #a77d56; border: 1px solid #806043; color: #fffaf0; cursor: pointer; }
+.calendar-event-day:hover, .calendar-event-day:focus-visible { background: #594c3e; outline: 2px solid #24384b; outline-offset: 2px; }
+.calendar-legend { margin: 1.2rem 0 0; color: #52606a; font: .75rem "Trebuchet MS", Arial, sans-serif; }
+.calendar-legend span { color: #a77d56; }
+.event-details-panel h3 { margin: 1rem 0; font-size: 1.5rem; font-weight: 400; }
+.event-details-panel div, .event-details-note { color: #455660; line-height: 1.7; }
+.event-details-panel ul { margin: 0; padding-left: 1.2rem; }
+.event-details-panel li + li { margin-top: .5rem; }
+.event-details-note { margin: 2rem 0 0; font-size: .85rem; }
+.research-insights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2.5rem; }
+.research-insights p { margin: 0; padding-top: 1.5rem; border-top: 1px solid #bfb4a3; color: #455660; line-height: 1.8; }
 @media (max-width: 850px) {
   .hero { min-height: 740px; background-position: 65% center; }
   .case-grid { grid-template-columns: repeat(2, 1fr); border-top: 1px solid #bfb4a3; }
@@ -147,6 +172,9 @@ h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.
   .next-chapter-inner { display: block; }
   .chart-grid { grid-template-columns: 1fr; }
   .chart-card-wide { grid-column: auto; }
+  .calendar-layout, .research-insights { grid-template-columns: 1fr; }
+  .research-insights { gap: 1rem; }
+  .calendar-controls label { flex-basis: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
