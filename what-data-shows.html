@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the patterns in Washington, D.C. bike-sharing demand by time, season, weather and day type.">
+  <title>What data shows | Sharp Eye</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="chapter-header">
+    <div class="topbar wrap">
+      <a class="brand" href="index.html" aria-label="Sharp Eye home">
+        <img src="Steampunk%20Sharp%20Eye%20Emblem%20Jiova.png" alt="Sharp Eye">
+      </a>
+      <a class="top-link" href="index.html#case-files">All case files <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="chapter-nav wrap" aria-label="Investigation chapters">
+      <a href="index.html">Home</a>
+      <a href="about-our-customer.html">Our customer</a>
+      <a href="what-data-shows.html" aria-current="page">What data shows</a>
+      <a href="coming-soon.html#additional-research">Additional research</a>
+      <a href="coming-soon.html#conclusions">Conclusions</a>
+      <a href="coming-soon.html#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="data-intro wrap">
+      <p class="eyebrow"><span class="rule"></span> Case file No. 02</p>
+      <h1>What <em>data shows.</em></h1>
+      <p class="lead">From rush-hour rhythms to changing seasons, we follow the patterns in Washington, D.C.’s bike-sharing records from 2011–2012.</p>
+      <p class="data-context">Daily charts show average rentals per day; hourly charts use observed hours only. These historical patterns do not establish cause and effect.</p>
+      <a class="button" href="#demand">Explore the evidence <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="case-section" id="demand" aria-labelledby="demand-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 01 · The daily rhythm</p>
+        <h2 id="demand-title">Basic demand <em>overview.</em></h2>
+        <div class="chart-grid">
+          <figure class="chart-card">
+            <h3>Hourly demand</h3>
+            <img src="website-charts/hourly-demand.svg" alt="Average rentals per observed hour peak at 17:00, with a second peak at 08:00." loading="lazy">
+            <figcaption>Demand peaks at 17:00, with a secondary morning peak at 08:00.</figcaption>
+          </figure>
+          <figure class="chart-card">
+            <h3>Working days vs non-working days: hourly profile</h3>
+            <img src="website-charts/hourly-day-type.svg" alt="Working-day rentals have morning and evening peaks, while non-working days have a broader midday peak." loading="lazy">
+            <figcaption>Working days show morning and evening peaks; non-working days peak around midday. Non-working days include weekends and holidays.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section wrap" aria-labelledby="season-title">
+      <p class="eyebrow"><span class="rule"></span> 02 · The changing seasons</p>
+      <h2 id="season-title">Seasonal demand <em>overview.</em></h2>
+      <div class="chart-grid">
+        <figure class="chart-card">
+          <h3>Seasonal demand</h3>
+          <img src="website-charts/seasonal-demand.svg" alt="Mean daily rentals are highest for season code 3 and fall for code 4." loading="lazy">
+          <figcaption>Using the notebook’s calendar-based labels, average demand rises in summer and decreases again in fall.</figcaption>
+        </figure>
+        <figure class="chart-card">
+          <h3>Monthly demand</h3>
+          <img src="website-charts/monthly-demand.svg" alt="June and September have the highest average daily rentals among the months." loading="lazy">
+          <figcaption>June and September have the strongest daily averages.</figcaption>
+        </figure>
+      </div>
+      <p class="data-note"><strong>Season-label caveat:</strong> The notebook uses calendar-based labels (1 winter, 2 spring, 3 summer, 4 fall), which differ from the original dataset README and lookup table. The mapping should be confirmed before integrating the labels.</p>
+    </section>
+
+    <section class="case-section" aria-labelledby="weather-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 03 · Under changing skies</p>
+        <h2 id="weather-title">How does weather affect <em>demand?</em></h2>
+        <div class="chart-grid">
+          <figure class="chart-card">
+            <h3>Weather conditions</h3>
+            <img src="website-charts/weather-demand.svg" alt="Clear or partly cloudy days have the highest mean rentals, followed by mist and then light rain or snow." loading="lazy">
+            <figcaption>Clear conditions have higher average rentals. Severe weather has no daily observations; small groups require caution.</figcaption>
+          </figure>
+          <figure class="chart-card">
+            <h3>Temperature and rental demand</h3>
+            <img src="website-charts/temperature-demand.svg" alt="Scatter plot of daily rentals and normalized temperature, showing a generally positive association over much of the observed range." loading="lazy">
+            <figcaption>Temperature is positively associated with demand over much of the observed range. This is not evidence of causality.</figcaption>
+          </figure>
+          <figure class="chart-card chart-card-wide">
+            <h3>Daily Pearson correlations</h3>
+            <img src="website-charts/daily-correlations.svg" alt="Correlation heatmap for daily temperature, feeling temperature, humidity, wind speed and rentals. Temperature and feeling temperature are strongly correlated." loading="lazy">
+            <figcaption>Temperature and feeling temperature are closely related. Customer counts are excluded because they sum directly to total rentals.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="data-section wrap" aria-labelledby="weekday-title">
+      <p class="eyebrow"><span class="rule"></span> 04 · Across the week</p>
+      <h2 id="weekday-title">Demand by <em>day of the week.</em></h2>
+      <div class="chart-grid">
+        <figure class="chart-card chart-card-wide">
+          <h3>Day of the week</h3>
+          <img src="website-charts/weekday-demand.svg" alt="Friday has the highest mean at about 4,690 daily rentals; Sunday has the lowest at about 4,229." loading="lazy">
+          <figcaption>Friday has the highest daily mean (4,690); Sunday the lowest (4,229). The difference is modest: about 461 rentals, or 11% of Sunday’s average.</figcaption>
+        </figure>
+        <figure class="chart-card chart-card-wide">
+          <h3>Average hourly rentals by weekday</h3>
+          <img src="website-charts/weekday-hourly.svg" alt="Heatmap showing morning and evening peaks on weekdays and broader daytime demand on weekends." loading="lazy">
+          <figcaption>Weekday commuting peaks contrast with the broader weekend daytime demand.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="case-section" aria-labelledby="day-type-title">
+      <div class="wrap data-section">
+        <p class="eyebrow"><span class="rule"></span> 05 &amp; 06 · Days off</p>
+        <h2 id="day-type-title">Holidays and <em>working days.</em></h2>
+        <div class="chart-grid">
+          <figure class="chart-card">
+            <h3>Does demand increase during the holidays?</h3>
+            <img src="website-charts/holiday-demand.svg" alt="Average daily rentals are approximately 3,735 on holidays and 4,527 on non-holidays." loading="lazy">
+            <figcaption>Average demand is lower on holidays: 3,735 rentals versus 4,527 on non-holidays. Only 21 holidays are observed, so interpret the comparison with care.</figcaption>
+          </figure>
+          <figure class="chart-card">
+            <h3>How does demand change on non-working days?</h3>
+            <img src="website-charts/working-day-demand.svg" alt="Working days average about 4,585 daily rentals and non-working days about 4,330." loading="lazy">
+            <figcaption>Average daily demand differs less between working days (4,585) and non-working days (4,330).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="next-chapter">
+      <div class="wrap next-chapter-inner">
+        <div><p class="eyebrow">Continue the investigation</p><h2>Next: <em>Additional research.</em></h2><p>The next chapter is coming soon.</p></div>
+        <a class="button" href="coming-soon.html#additional-research">Next case file <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span>SHARP EYE <span aria-hidden="true">✦</span> DATA AGENCY</span><a href="index.html">Home</a><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

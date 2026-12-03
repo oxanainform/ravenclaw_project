@@ -78,6 +78,43 @@ h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.
 .placeholder-brand { margin-bottom: 3rem; }
 .placeholder h1 { font-size: clamp(3rem, 6vw, 5rem); }
 .placeholder > p:not(.eyebrow) { color: #e4ddd0; line-height: 1.7; }
+.chapter-header { background: #192938; }
+.chapter-nav { display: flex; flex-wrap: wrap; gap: .75rem 1.8rem; padding-top: 2rem; padding-bottom: 1.25rem; font: bold .62rem/1.5 "Trebuchet MS", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.chapter-nav a { color: #d7d4ca; text-decoration: none; }
+.chapter-nav a:hover, .chapter-nav a[aria-current="page"] { color: #e2bc8e; }
+.chapter-nav a[aria-current="page"] { border-bottom: 1px solid currentColor; }
+.customer-hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 7vw, 7rem); align-items: center; padding-top: clamp(4rem, 7vw, 7rem); padding-bottom: clamp(5rem, 9vw, 9rem); }
+.customer-hero h1 { font-size: clamp(3.2rem, 5.5vw, 5.8rem); }
+.customer-intro { color: #d5b68f; font-size: 1.25rem; font-style: italic; line-height: 1.5; }
+.customer-art { margin: 0; padding: .6rem; border: 1px solid rgba(195,160,116,.55); background: rgba(195,160,116,.08); }
+.customer-art img { display: block; width: 100%; height: auto; }
+.customer-art figcaption { padding: .85rem .3rem .3rem; color: #d0c3b0; font: .6rem/1.5 "Trebuchet MS", Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.customer-art figcaption span { color: var(--bronze); float: right; }
+.question-list { list-style: none; padding: 0; margin: 3rem 0 0; border-top: 1px solid #bfb4a3; }
+.question-list li { display: grid; grid-template-columns: 4rem 1fr; gap: 1rem; align-items: baseline; padding: 1.5rem 0; border-bottom: 1px solid #bfb4a3; }
+.question-list li span { color: #80684f; font: bold .65rem "Trebuchet MS", Arial, sans-serif; letter-spacing: .12em; }
+.question-list p { margin: 0; font-size: clamp(1.2rem, 2vw, 1.6rem); line-height: 1.4; }
+.goals-section { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(4rem, 9vw, 9rem); }
+.goals-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(195,160,116,.35); }
+.goals-list li { position: relative; padding: 1.25rem 0 1.25rem 1.8rem; border-bottom: 1px solid rgba(195,160,116,.35); color: #dedbd1; font-size: 1.05rem; line-height: 1.5; }
+.goals-list li::before { content: "\2726"; position: absolute; left: 0; color: var(--bronze); font-size: .75rem; }
+.next-chapter { background: #263849; border-top: 1px solid rgba(195,160,116,.25); }
+.next-chapter-inner { display: flex; justify-content: space-between; align-items: center; gap: 2rem; padding-top: 4rem; padding-bottom: 4rem; }
+.next-chapter h2 { font-size: clamp(2rem, 3vw, 3rem); margin: .8rem 0; }
+.next-chapter p:not(.eyebrow) { color: #d0d0ca; margin-bottom: 0; }
+.next-chapter .button { flex-shrink: 0; }
+.data-intro { padding-top: clamp(4rem, 7vw, 7rem); padding-bottom: clamp(4rem, 7vw, 7rem); }
+.data-intro h1 { font-size: clamp(3.2rem, 5.5vw, 5.8rem); }
+.data-context { max-width: 700px; color: #d0d0ca; line-height: 1.7; font-size: .95rem; }
+.data-section { padding-top: clamp(4rem, 7vw, 7rem); padding-bottom: clamp(4rem, 7vw, 7rem); }
+.chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.5rem; }
+.chart-card { min-width: 0; margin: 0; padding: clamp(1.2rem, 2.5vw, 2rem); color: var(--ink); background: #f3eee4; border: 1px solid #c8bbaa; }
+.chart-card-wide { grid-column: 1 / -1; }
+.chart-card h3 { font-weight: 400; font-size: 1.4rem; line-height: 1.3; margin-bottom: 1rem; }
+.chart-card img { display: block; width: 100%; height: auto; }
+.chart-card-wide img { max-width: 950px; margin: 0 auto; }
+.chart-card figcaption { margin-top: 1.2rem; color: #445460; font-size: .98rem; line-height: 1.7; }
+.data-note { max-width: 900px; margin: 1.5rem 0 0; color: #d0d0ca; line-height: 1.7; font-size: .9rem; }
 @media (max-width: 850px) {
   .hero { min-height: 740px; background-position: 65% center; }
   .case-grid { grid-template-columns: repeat(2, 1fr); border-top: 1px solid #bfb4a3; }
@@ -85,6 +122,8 @@ h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.
   .intro { grid-template-columns: 1fr 3fr; }
   .intro-mark { display: none; }
   .about { gap: 4rem; }
+  .customer-hero { gap: 2.5rem; }
+  .goals-section { gap: 3rem; }
 }
 @media (max-width: 600px) {
   .wrap { width: calc(100% - 2.5rem); }
@@ -100,6 +139,14 @@ h2 { font-size: clamp(2.4rem, 4vw, 4.5rem); font-weight: 400; letter-spacing: -.
   .card-icon { margin-top: 1.5rem; }
   .team li { grid-template-columns: 1.5rem 1fr; }
   .team-role { grid-column: 2; text-align: left; }
+  .chapter-nav { gap: .8rem 1.2rem; }
+  .customer-hero, .goals-section { grid-template-columns: 1fr; }
+  .customer-hero { gap: 3rem; }
+  .goals-section { gap: 2rem; }
+  .question-list li { grid-template-columns: 2rem 1fr; }
+  .next-chapter-inner { display: block; }
+  .chart-grid { grid-template-columns: 1fr; }
+  .chart-card-wide { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

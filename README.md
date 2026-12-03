@@ -3,10 +3,14 @@ This repository is for IronHack project for Ravenclaw Team 2026.
 
 ## Website
 
-Open `index.html` in a browser to view the Sharp Eye landing page. The five
-case-file links currently lead to a shared coming-soon page; replace their
-destinations as the individual report pages are created. The page uses the
-two artwork files in the repository root.
+Open `index.html` in a browser to view the Sharp Eye landing page, customer
+chapter and data analysis. The remaining case-file links lead to a shared coming-soon
+page; replace their destinations as the individual report pages are created.
+The website uses artwork files in the repository root.
+
+The data page's SVG charts are generated from the original dataset CSVs using
+`python3 scripts/generate_website_charts.py` (requires pandas, NumPy and
+Matplotlib). The notebook's season-label caveat is noted on the page.
 
 The dataset includes two lookup tables: `bike_sharing_dataset/season.csv`
 and `bike_sharing_dataset/weathersit.csv`. Join their `digit` columns to
