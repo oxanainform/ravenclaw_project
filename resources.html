@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data sources, methods, caveats and citation for Sharp Eye's bike-sharing investigation.">
+  <title>Resources | Sharp Eye</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="resources.css">
+</head>
+<body class="resources-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="chapter-header">
+    <div class="topbar wrap">
+      <a class="brand" href="index.html" aria-label="Sharp Eye home">
+        <img src="Steampunk%20Sharp%20Eye%20Emblem%20Jiova.png" alt="Sharp Eye">
+      </a>
+      <a class="top-link" href="index.html#case-files">All case files <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="chapter-nav wrap" aria-label="Investigation chapters">
+      <a href="index.html">Home</a>
+      <a href="about-our-customer.html">Our customer</a>
+      <a href="what-data-shows.html">What data shows</a>
+      <a href="additional-research.html">Additional research</a>
+      <a href="conclusions.html">Conclusions</a>
+      <a href="resources.html" aria-current="page">Resources</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="resources-hero">
+      <img src="Edwardian%20Family%20Bicycle%20Ride%20in%20the%20Park.png" alt="An Edwardian family rides bicycles together through a sunlit park.">
+    </div>
+    <section class="wrap resources-intro">
+      <p class="eyebrow"><span class="rule"></span> Case file No. 05</p>
+      <h1>The <em>resources.</em></h1>
+      <p>Every investigation begins somewhere. Here are the sources, methods and citation behind our story.</p>
+    </section>
+
+    <section class="wrap resources-section" aria-labelledby="sources-title">
+      <p class="eyebrow"><span class="rule"></span> 01 · The source material</p>
+      <h2 id="sources-title">Data <em>sources.</em></h2>
+      <p class="resources-lead">Explore the original sources and the files used in this investigation.</p>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <p class="resource-type">Bike-sharing data</p>
+          <h3>UCI Bike Sharing Dataset</h3>
+          <p>Daily and hourly Capital Bikeshare counts, with weather and seasonal information for 2011–2012.</p>
+          <a href="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset">Explore the dataset <span aria-hidden="true">↗</span></a>
+          <div class="resource-local"><a href="bike_sharing_dataset/day.csv">Daily CSV</a><a href="bike_sharing_dataset/hour.csv">Hourly CSV</a><a href="bike_sharing_dataset/Readme.txt">Dataset README</a></div>
+        </article>
+        <article class="resource-card">
+          <p class="resource-type">Original rental records</p>
+          <h3>Capital Bikeshare</h3>
+          <p>The system data source identified in the dataset documentation.</p>
+          <a href="https://capitalbikeshare.com/system-data">Explore system data <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="resource-card">
+          <p class="resource-type">City events</p>
+          <h3>D.C. special-events calendars</h3>
+          <p>HSEMA calendars used to compile the recorded event dates in our additional research.</p>
+          <a href="https://hsema.dc.gov/page/msetg-special-events-calendar">Explore the calendars <span aria-hidden="true">↗</span></a>
+          <div class="resource-local"><a href="https://hsema.dc.gov/sites/default/files/2026-09/2011%20MSETG%20Calendar.pdf">2011 calendar PDF</a><a href="https://hsema.dc.gov/sites/default/files/2026-09/2012%20MSETG%20Calendar.pdf">2012 calendar PDF</a><a href="public_events_dataset/Washington_DC_Events_2011_2012.csv">Extracted events CSV</a></div>
+        </article>
+        <article class="resource-card">
+          <p class="resource-type">Weather and holidays</p>
+          <h3>Sources cited in the dataset README</h3>
+          <p>The original documentation identifies Freemeteo for weather and the D.C. holiday schedule for holidays. These historical links may have moved or restrict access.</p>
+          <div class="resource-local"><a href="http://www.freemeteo.com">Freemeteo</a><a href="http://dchr.dc.gov/page/holiday-schedule">D.C. holiday schedule</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="resources-band" aria-labelledby="github-title">
+      <div class="wrap resources-section">
+        <p class="eyebrow"><span class="rule"></span> 02 · The project</p>
+        <h2 id="github-title">Explore the <em>repository.</em></h2>
+        <p class="resources-lead">Discover the datasets, notebooks and website behind the investigation.</p>
+        <a class="resources-link" href="https://github.com/oxanainform/ravenclaw_project">Visit the Sharp Eye project on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wrap resources-section" aria-labelledby="methods-title">
+      <p class="eyebrow"><span class="rule"></span> 03 · Reading the evidence</p>
+      <h2 id="methods-title">Methods &amp; <em>caveats.</em></h2>
+      <div class="method-list">
+        <article><span>01</span><div><h3>Daily and hourly data</h3><p>The daily file contains one record per day; the hourly file contains one per observed hour. They are two aggregations of the same rentals, so their totals should not be added together. Hourly averages use observed records rather than treating missing hours as zero.</p></div></article>
+        <article><span>02</span><div><h3>Matching event dates</h3><p>We match extracted event dates to daily rental dates. A day with multiple recorded events is counted once. A day without a recorded event is not necessarily a day without any event; the source calendar is not exhaustive.</p></div></article>
+        <article><span>03</span><div><h3>The season-label conflict</h3><p>The original dataset README labels season codes 1–4 as spring, summer, fall and winter, while the team report and notebook use winter, spring, summer and fall. The site’s seasonal chart follows the notebook’s calendar-based labels. Confirm the mapping before integrating the labels.</p></div></article>
+      </div>
+    </section>
+
+    <section class="resources-band" aria-labelledby="citation-title">
+      <div class="wrap resources-section">
+        <p class="eyebrow"><span class="rule"></span> 04 · Acknowledging the source</p>
+        <h2 id="citation-title">Required <em>citation.</em></h2>
+        <blockquote class="citation">
+          <p>Fanaee-T, Hadi, and João Gama. “Event labeling combining ensemble detectors and background knowledge.” <cite>Progress in Artificial Intelligence</cite> (2013), pp. 1–15. Springer Berlin Heidelberg.</p>
+          <a href="https://doi.org/10.1007/s13748-013-0040-3">doi:10.1007/s13748-013-0040-3 <span aria-hidden="true">↗</span></a>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+  <footer class="footer resources-footer"><div class="wrap footer-inner"><span>SHARP EYE <span aria-hidden="true">✦</span> DATA AGENCY</span><a href="index.html">Home</a><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

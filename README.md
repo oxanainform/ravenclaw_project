@@ -3,9 +3,8 @@ This repository is for IronHack project for Ravenclaw Team 2026.
 
 ## Website
 
-Open `index.html` in a browser to view the Sharp Eye landing page, customer
-chapter, data analysis and additional research. The remaining case-file links lead to a shared coming-soon
-page; replace their destinations as the individual report pages are created.
+Open `index.html` in a browser to view the Sharp Eye website, including the
+customer, data analysis, additional research, conclusions and resources pages.
 The website uses artwork files in the repository root.
 
 The data page's SVG charts are generated from the original dataset CSVs using
