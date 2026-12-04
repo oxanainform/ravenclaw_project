@@ -24,6 +24,18 @@ and `bike_sharing_dataset/weathersit.csv`. Join their `digit` columns to
 the `season` and `weathersit` columns, respectively, in `day.csv` or
 `hour.csv`. Their descriptions follow the dataset's original `Readme.txt`.
 
+## Database files
+
+* [bikes_dump.sql](bikes_dump.sql) is a MySQL dump containing the `bike_sharing`
+  database, its daily and hourly rental tables, and the season and weather lookup
+  tables with their relationships and data. Importing it drops and recreates
+  those tables, so back up any existing data first. The hourly `windspeed` column
+  is stored as an integer, losing decimal precision; use the original hourly CSV
+  for analyses that need accurate windspeed values.
+* [bike_sharing_db_diagram.mwb](bike_sharing_dataset/bike_sharing_db_diagram.mwb)
+  is a MySQL Workbench model showing the database tables and their relationships.
+  Open it in MySQL Workbench to explore the diagram.
+
 The Fact agency will investigate bike-sharing usage patterns in order to understanding and predicting bike-sharing demand
 
 # Working title:
