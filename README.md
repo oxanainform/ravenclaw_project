@@ -98,3 +98,28 @@ Several limitations will be considered when interpreting the results:
 * Historical external datasets may have different levels of temporal and geographic granularity.
 * Correlations between external factors and rental demand do not necessarily establish causation.
 * Predictive models trained on historical data may not generalise to present-day mobility patterns.
+
+# MySQL Database Setup & Data Validation
+
+The `bike_sharing` database has been successfully imported and validated.
+
+**Database structure**
+- `day`: 731 daily records
+- `hour`: 17,379 hourly records
+- `season`: 4 lookup records
+- `weathersit`: 4 lookup records
+
+**Validation completed**
+- Checked primary keys and duplicate records.
+- Checked missing values in selected columns.
+- Validated rental counts and consistency between daily and hourly datasets.
+- Checked date coverage, years, months, weekdays and hourly distribution.
+- Validated season, weather, holiday and working-day categories.
+- Checked temperature, humidity and windspeed ranges.
+
+**Important correction**
+The hourly `windspeed` column was initially imported as `INT`, causing decimal precision to be lost. It has been corrected to `DOUBLE`, and all 17,379 windspeed values were compared against the original CSV. All 17,379 matched, with zero mismatches.
+
+**Final database status**
+The temporary staging table has been removed. The database contains the four intended tables and is ready for the next project stage.
+
