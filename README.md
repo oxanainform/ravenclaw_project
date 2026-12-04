@@ -36,7 +36,7 @@ the `season` and `weathersit` columns, respectively, in `day.csv` or
   is a MySQL Workbench model showing the database tables and their relationships.
   Open it in MySQL Workbench to explore the diagram.
 
-The Fact agency will investigate bike-sharing usage patterns in order to understanding and predicting bike-sharing demand
+The Sharp Eye agency will investigate bike-sharing usage patterns in order to understanding and predicting bike-sharing demand
 
 # Working title:
 Urban Mobility Intelligence: Understanding and Predicting Bike-Sharing Demand
