@@ -5,7 +5,7 @@ import json
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from generate_website_charts import BRONZE, NAVY, OUTPUT, PAPER, ROOT, bar_chart, setup_plot
+from generate_website_charts import BRONZE, NAVY, OUTPUT, PAPER, ROOT, WEBSITE, bar_chart, setup_plot
 
 
 def main():
@@ -23,7 +23,7 @@ def main():
         raise ValueError("Some event dates do not match the daily rental dataset.")
 
     events_by_date = events.groupby("date", sort=True)["event_name"].agg(list).to_dict()
-    (ROOT / "events-data.js").write_text(
+    (WEBSITE / "events-data.js").write_text(
         "const eventsByDate = " + json.dumps(events_by_date, ensure_ascii=True, indent=2) + ";\n",
         encoding="utf-8",
     )

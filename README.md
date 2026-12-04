@@ -3,15 +3,20 @@ This repository is for IronHack project for Ravenclaw Team 2026.
 
 ## Website
 
-Open `index.html` in a browser to view the Sharp Eye website, including the
+Open `website/index.html` in a browser to view the Sharp Eye website, including the
 customer, data analysis, additional research, conclusions and resources pages.
-The website uses artwork files in the repository root.
+The website's pages, artwork, chart assets and generation scripts are in
+`website/`; shared datasets remain in their original folders. When hosting the
+site, publish the repository root so its dataset links remain available, and
+open the `website/` path relative to the published repository root.
 
 The data page's SVG charts are generated from the original dataset CSVs using
-`python3 scripts/generate_website_charts.py` (requires pandas, NumPy and
+`python3 website/scripts/generate_website_charts.py` (requires pandas, NumPy and
 Matplotlib). The notebook's season-label caveat is noted on the page.
-Run `python3 scripts/generate_event_assets.py` after updating the event or
+Run `python3 website/scripts/generate_event_assets.py` after updating the event or
 daily rental CSV to regenerate the event charts and interactive calendar data.
+Run `python3 website/scripts/generate_conclusions_chart.py` to regenerate the
+conclusions page's historical demand chart. Commands are run from the repository root.
 The calendar uses JavaScript and works when opened locally.
 
 The dataset includes two lookup tables: `bike_sharing_dataset/season.csv`

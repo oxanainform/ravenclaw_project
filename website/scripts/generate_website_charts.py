@@ -12,8 +12,9 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 
 
-ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "website-charts"
+WEBSITE = Path(__file__).resolve().parents[1]
+ROOT = WEBSITE.parent
+OUTPUT = WEBSITE / "website-charts"
 PAPER = "#f3eee4"
 NAVY = "#24384b"
 BRONZE = "#a77d56"
